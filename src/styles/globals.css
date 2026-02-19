@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Netflix Black */
+:root {
+  --netflix-black: #141414;
+  --netflix-dark: #181818;
+  --netflix-red: #E50914;
+  --netflix-red-hover: #f40612;
+  --netflix-gray: #808080;
+}
+
+html {
+  background: #141414;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Source Sans 3', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background: #141414;
+  color: white;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+  background: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Hover Glow - Netflix card */
+.card {
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.08);
+  z-index: 10;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.7);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #181818;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #808080;
+  border-radius: 4px;
+}

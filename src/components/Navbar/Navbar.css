@@ -1,0 +1,182 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  min-height: 56px;
+  transition: background 0.3s;
+}
+
+.navbar--scrolled {
+  background: #141414;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.navbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+  padding: 0 4%;
+}
+
+.navbar__logo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.75rem;
+  letter-spacing: 2px;
+  color: #E50914;
+}
+
+.navbar__nav {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar__nav a {
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navbar__nav a:hover {
+  color: #808080;
+}
+
+.navbar__right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.navbar__search {
+  display: flex;
+  align-items: center;
+}
+
+.navbar__search--open .navbar__search-input-wrap {
+  width: 220px;
+  opacity: 1;
+}
+
+.navbar__search-btn {
+  padding: 8px;
+  color: white;
+}
+
+.navbar__search-input-wrap {
+  position: relative;
+  width: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: width 0.2s, opacity 0.2s;
+}
+
+.navbar__search-input {
+  width: 100%;
+  height: 36px;
+  padding: 0 12px;
+  margin-left: 4px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 2px;
+  color: white;
+  font-size: 0.95rem;
+}
+
+.navbar__search-results {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 4px;
+  background: rgba(20, 20, 20, 0.98);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.navbar__search-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 8px 12px;
+  text-align: left;
+  color: white;
+  transition: background 0.2s;
+}
+
+.navbar__search-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.navbar__search-item img {
+  width: 40px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.navbar__profile {
+  position: relative;
+}
+
+.navbar__profile-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.navbar__avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  background: #E50914;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.navbar__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 98;
+}
+
+.navbar__dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  min-width: 180px;
+  background: rgba(20, 20, 20, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  padding: 8px 0;
+  z-index: 99;
+}
+
+.navbar__dropdown a,
+.navbar__dropdown button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 16px;
+  color: white;
+  font-size: 0.9rem;
+  text-align: left;
+  transition: background 0.2s;
+}
+
+.navbar__dropdown a:hover,
+.navbar__dropdown button:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 768px) {
+  .navbar__nav { display: none; }
+}

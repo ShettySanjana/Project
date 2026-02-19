@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;500;600;700&display=swap');
+
+/* Pixel-perfect Netflix */
+.font-bebas { font-family: 'Bebas Neue', sans-serif; }
+
+/* Watch page */
+.watch {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  z-index: 200;
+}
+
+.watch__controls {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: opacity 0.3s;
+}
+
+.watch__controls:not(.visible) {
+  opacity: 0;
+}
+
+.watch__back {
+  position: absolute;
+  top: 16px;
+  left: 24px;
+  z-index: 10;
+  padding: 8px 16px;
+  background: rgba(0,0,0,0.5);
+  color: white;
+  border-radius: 4px;
+}
+
+.watch__title {
+  position: absolute;
+  top: 60px;
+  left: 24px;
+  z-index: 10;
+  font-size: 1.25rem;
+}
+
+.watch__video-wrap {
+  flex: 1;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.watch__video-wrap video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.watch__play-btn {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.watch__toolbar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 24px;
+  background: rgba(0,0,0,0.8);
+}
+
+.details-loading,
+.details-error {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.spinner {
+  width: 48px;
+  height: 48px;
+  border: 4px solid #808080;
+  border-top-color: #E50914;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

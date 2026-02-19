@@ -1,0 +1,11 @@
+.profile-card {
+  position: relative;
+}
+
+.profile-card:hover .profile-name,
+.profile-card.add:hover .add-icon {
+  color: white;
+  border-color: white;
+  background: white;
+  color: #141414;
+}

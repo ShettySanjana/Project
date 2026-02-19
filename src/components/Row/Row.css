@@ -1,0 +1,62 @@
+/* Netflix Row - Horizontal scroll */
+.row {
+  margin-bottom: 48px;
+}
+
+.row__title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  padding: 0 4%;
+}
+
+.row__container {
+  position: relative;
+  padding: 0 4%;
+}
+
+.row__container:hover .row__nav {
+  opacity: 1;
+}
+
+.row__nav {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 60px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.row__nav--left {
+  left: 0;
+  background: linear-gradient(to right, #141414, transparent);
+}
+
+.row__nav--right {
+  right: 0;
+  background: linear-gradient(to left, #141414, transparent);
+}
+
+.row__nav:hover {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.row__scroll {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  padding: 4px 0;
+  scrollbar-width: none;
+}
+
+.row__scroll::-webkit-scrollbar {
+  display: none;
+}
